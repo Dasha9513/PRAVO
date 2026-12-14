@@ -1,0 +1,55 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-md);
+    line-height: var(--line-height-base);
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    overflow-x: clip;
+}
+h1, h2, h3 {
+    margin: 0;
+    font-family: var(--font-family-heading);
+    font-weight: 400;
+    line-height: var(--line-height-tight);
+}
+img,
+video,
+svg {
+    max-width: 100%;
+    height: auto;
+}
+img {
+    display: block;
+}
+:where(a, button, input, textarea, select, [tabindex]:not([tabindex="-1"])):focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+}
+::selection {
+    color: var(--color-primary);
+    background-color: var(--color-accent);
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

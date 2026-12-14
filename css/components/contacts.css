@@ -1,0 +1,203 @@
+.contacts {
+    padding-block: var(--space-xl);
+    background-color: var(--color-bg);
+}
+.contacts__inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-xl);
+    align-items: stretch;
+}
+.contacts__info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+.contacts__title {
+    font-size: var(--font-size-xl);
+    color: var(--color-primary);
+    font-family: var(--font-family-heading);
+}
+.contacts__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+.contacts__item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-md);
+}
+.contacts__icon {
+    color: var(--color-accent);
+    flex-shrink: 0;
+    margin-top: 4px;
+}
+.contacts__label {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+    margin-bottom: 4px;
+}
+.contacts__value {
+    font-size: var(--font-size-lg);
+    color: var(--color-primary);
+    font-weight: 500;
+}
+ .contacts__map {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 400px;
+    min-height: 400px;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    background-color: #e5e5e5;
+}
+.contacts__map-frame {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    border: 0;
+}
+.contacts__map-link {
+    position: absolute;
+    z-index: 2;
+    right: 14px;
+    bottom: 14px;
+    display: inline-block;
+    margin: 0;
+    padding: 9px 13px;
+    border-radius: 6px;
+    color: var(--color-primary);
+    background: rgba(255, 255, 255, 0.94);
+    font-size: 14px;
+    text-decoration: none;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.14);
+}
+.contacts__map-link:hover { text-decoration: underline; }
+@media (max-width: 1024px) {
+    .contacts__inner { grid-template-columns: 1fr; }
+    .contacts__map { height: 340px; min-height: 340px; }
+}
+@media (max-width: 768px) {
+    .contacts__map { height: 300px; min-height: 300px; }
+}
+
+@media (max-width: 768px) {
+    .contacts { padding-block: var(--space-lg); }
+    .contacts__inner {
+        width: 100%; min-width: 0;
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-lg);
+    }
+    .contacts__info, .contacts__item, .contacts__item > div { min-width: 0; }
+    .contacts__title { font-size: clamp(1.8rem, 7vw, 2.2rem); line-height: 1.15; }
+    .contacts__value {
+        display: inline-block; max-width: 100%;
+        font-size: clamp(1rem, 4.5vw, 1.2rem);
+        overflow-wrap: anywhere;
+    }
+    .contacts__map { width: 100%; height: clamp(240px, 75vw, 320px); min-height: 0; }
+}
+
+
+@media (max-width: 768px) {
+    .contacts-page .booking {
+        width: 100%;
+        overflow: hidden;
+        padding-block: 32px;
+    }
+
+    .contacts-page .booking__inner {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        align-items: stretch;
+        gap: 24px;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .contacts-page .booking__info,
+    .contacts-page .booking__form-wrapper {
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+        margin: 0;
+    }
+
+    .contacts-page .booking__title,
+    .contacts-page .booking__desc,
+    .contacts-page .booking__form-title {
+        max-width: 100%;
+        overflow-wrap: anywhere;
+    }
+
+    .contacts-page .form {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+        gap: 16px;
+    }
+
+    .contacts-page .form__group {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .contacts-page .form__input,
+    .contacts-page .form__textarea,
+    .contacts-page .form select.form__input {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .contacts-page .form__consent {
+        width: 100%;
+        min-width: 0;
+        align-items: flex-start;
+        overflow-wrap: anywhere;
+    }
+
+    .contacts-page .form__consent span {
+        min-width: 0;
+    }
+
+    .contacts-page .form__submit {
+        width: 100%;
+        max-width: 100%;
+        align-self: stretch;
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 380px) {
+    .contacts-page .booking__inner {
+        gap: 20px;
+    }
+
+    .contacts-page .booking__info {
+        padding-inline: 0;
+    }
+
+    .contacts-page .booking__desc {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+
+    .contacts-page .booking__form-wrapper {
+        padding-inline: 0;
+    }
+
+    .contacts-page .form__consent {
+        font-size: 12px;
+        line-height: 1.45;
+    }
+}
