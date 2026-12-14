@@ -1,0 +1,41 @@
+.catalog {
+    padding-block: 40px 80px;
+}
+.catalog__filters {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 48px;
+    flex-wrap: wrap;
+    padding-top: 20px;
+}
+.catalog__filter-btn {
+    background-color: transparent;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+    padding: 8px 16px;
+    font-family: var(--font-family-base);
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+}
+.catalog__filter-btn:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+}
+.filter-radio {
+    display: none;
+}
+#filter-all:checked ~ .catalog__filters label[for="filter-all"],
+#filter-personal:checked ~ .catalog__filters label[for="filter-personal"],
+#filter-business:checked ~ .catalog__filters label[for="filter-business"] {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--color-primary);
+}
+#filter-all:checked ~ .services__grid .service-card { display: flex; }
+#filter-personal:checked ~ .services__grid .service-card { display: none; }
+#filter-personal:checked ~ .services__grid .service-card[data-category*="personal"] { display: flex; }
+#filter-business:checked ~ .services__grid .service-card { display: none; }
+#filter-business:checked ~ .services__grid .service-card[data-category*="business"] { display: flex; }

@@ -1,0 +1,95 @@
+.service-detail {
+    padding-block: var(--space-xl);
+    background-color: var(--color-bg);
+}
+.service-detail__inner {
+    display: grid;
+    grid-template-columns: 1fr 400px;
+    gap: var(--space-xl);
+    align-items: start;
+}
+.service-detail__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+.service-detail__heading {
+    font-size: 2rem;
+    color: var(--color-primary);
+    font-family: var(--font-family-heading);
+    font-weight: 700;
+    margin-bottom: var(--space-sm);
+}
+.service-detail__subheading {
+    font-size: var(--font-size-lg);
+    color: var(--color-primary);
+    margin-top: var(--space-md);
+    font-family: var(--font-family-heading);
+}
+.service-detail__text {
+    font-size: var(--font-size-md);
+    color: var(--color-text-muted);
+    line-height: 1.6;
+}
+.service-detail__list {
+    list-style: disc;
+    padding-left: 20px;
+    color: var(--color-text-muted);
+    line-height: 1.6;
+}
+.service-detail__list li {
+    margin-bottom: 8px;
+}
+.service-detail__price-block {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: var(--space-lg);
+    padding: 20px;
+    background-color: var(--color-bg-alt);
+    border-radius: var(--radius-md);
+}
+.service-detail__price-label {
+    font-weight: 600;
+    color: var(--color-primary);
+}
+.service-detail__price-value {
+    font-size: var(--font-size-xl);
+    color: var(--color-accent);
+    font-family: var(--font-family-heading);
+}
+.service-detail__sidebar {
+    background-color: var(--color-primary);
+    padding: var(--space-lg);
+    border-radius: var(--radius-md);
+    color: var(--color-text-on-dark);
+}
+.service-detail__form-title {
+    font-size: var(--font-size-lg);
+    margin-bottom: var(--space-xs);
+    font-family: var(--font-family-heading);
+    color: var(--color-accent);
+}
+.service-detail__form-desc {
+    font-size: var(--font-size-sm);
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: var(--space-md);
+    line-height: 1.5;
+}
+.service-detail__sidebar .form__input,
+.service-detail__sidebar .form__textarea {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+.service-detail__sidebar .form__label {
+    color: var(--color-accent);
+}
+.service-detail__sidebar .form__submit {
+    width: 100%;
+}
+@media (max-width: 1024px) {
+    .service-detail__inner {
+        grid-template-columns: 1fr;
+    }
+}

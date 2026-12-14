@@ -1,0 +1,35 @@
+:root {
+    --color-primary: #0f1e35;
+    --color-accent: #C5A880; 
+    --color-accent-hover: #b59a72;
+    --color-text: #1a1a1a;
+    --color-text-muted: #6b7280;
+    --color-text-on-dark: #ffffff;
+    --color-bg: #ffffff;
+    --color-bg-alt: #f7f7f7;
+    --color-bg-dark: #0f1e35;
+    --color-border: #e5e5e5;
+    --color-danger: #d94b4b;
+    --color-placeholder: #a0a0a0;
+    --font-family-heading: "Cormorant Garamond", Georgia, serif;
+    --font-family-base: "Inter", system-ui, sans-serif;
+    --font-size-xs: 0.75rem;
+    --font-size-sm: 0.875rem;
+    --font-size-md: 1rem;
+    --font-size-lg: 1.25rem;
+    --font-size-xl: 2rem;
+    --font-size-hero: 3rem;
+    --line-height-tight: 1.1;
+    --line-height-base: 1.5;
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-md: 1.5rem;
+    --space-lg: 2rem;
+    --space-xl: 4rem;
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --shadow-md: 0 12px 30px rgba(15, 30, 53, 0.12);
+    --transition-fast: 0.2s ease;
+    --container-width: 1200px;
+    --container-padding: 5rem;
+}

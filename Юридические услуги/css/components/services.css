@@ -1,0 +1,101 @@
+.services {
+    padding-block: var(--space-xl);
+    background-color: var(--color-bg-alt);
+}
+.services__subtitle {
+    text-align: center;
+    font-size: var(--font-size-xs);
+    color: var(--color-accent);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: var(--space-xs);
+}
+.services__title {
+    text-align: center;
+    font-size: var(--font-size-xl);
+    margin-bottom: var(--space-sm);
+    color: var(--color-primary);
+    font-weight: 400;
+}
+.services__desc {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto var(--space-xl);
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+}
+.services__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-md);
+}
+.service-card {
+    background-color: var(--color-bg);
+    padding: var(--space-lg);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.service-card:hover {
+    transform: scale(1.02);
+    box-shadow: var(--shadow-md);
+}
+.service-card__icon {
+    width: 48px;
+    height: 48px;
+    background-color: var(--color-bg-alt);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-accent);
+    margin-bottom: var(--space-md);
+}
+.service-card__title {
+    font-size: var(--font-size-lg);
+    margin-bottom: var(--space-xs);
+    color: var(--color-primary);
+    font-weight: 400;
+}
+.service-card__text {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-md);
+    flex-grow: 1;
+}
+.service-card__category {
+    font-size: 0.7rem;
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+    margin-bottom: var(--space-xs);
+}
+.service-card__price {
+    font-size: var(--font-size-sm);
+    color: var(--color-text);
+    margin-bottom: var(--space-sm);
+}
+.service-card__link {
+    color: var(--color-accent);
+    font-weight: 400;
+    font-size: var(--font-size-xs);
+    text-transform: uppercase;
+}
+@media (min-width: 481px) {
+    .services__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (min-width: 769px) {
+    .services__grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+@media (min-width: 1201px) {
+    .services__grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+@media (max-width: 768px) {
+    .service-card {
+        padding: var(--space-md);
+    }
+}
